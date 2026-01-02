@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 3.1.0?>
+
+<ManagedProjectBuildInfo>
+<project id="VisualAudio_mngd.cdt.managedbuild.target.gnu.cygwin.exe.759630340" name="Executable (Gnu on Windows)" projectType="cdt.managedbuild.target.gnu.cygwin.exe">
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1106399184" name="Debug" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.1862117587" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.507472566" name="Gnu Make.Debug" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.371057863" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+<option id="gnu.c.compiler.option.debugging.gprof.32354464" superClass="gnu.c.compiler.option.debugging.gprof" value="true" valueType="boolean"/>
+</tool>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.1691812528" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel_CV/cv/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel_CV/cxcore/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel_CV/highgui/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/duma/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/fbgrab}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/Ifc51/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/libsndfile-1_0_16/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel/include}&quot;"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.1653609619" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.593459018" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.572867268" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.681380677" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.1985511275" superClass="gnu.cpp.compiler.option.debugging.gprof" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.1861209449" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.most" valueType="enumerated"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.1090773097" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.445629212" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++ -pg" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.1672378120" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.2086511482" superClass="gnu.cpp.link.option.paths"/>
+<option id="gnu.cpp.link.option.libs.117438195" superClass="gnu.cpp.link.option.libs"/>
+<option id="gnu.cpp.link.option.userobjs.467930343" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cxcore.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cv.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cv100.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cxcore100.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.138293412" superClass="gnu.cpp.link.option.other"/>
+<option id="gnu.cpp.link.option.flags.2059785544" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.241252962" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+<macros/>
+</toolChain>
+</configuration>
+<configuration artifactExtension="exe" artifactName="VisualAudio_mngd" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.release.1875610287" name="Release" parent="cdt.managedbuild.config.gnu.cygwin.exe.release">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.release.1943039617" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.release">
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.release.1588925658" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.release"/>
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.release.1141399674" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.release"/>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.release.979538059" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.release"/>
+<tool id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.release.189572672" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.release"/>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.release.1749515258" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.release"/>
+<macros/>
+</toolChain>
+</configuration>
+<<<<<<< .mine
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="with -g3 -pg" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.813173744" name="DebugProfile" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.1449717429" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.715799868" name="Gnu Make" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.104512671" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+<option id="gnu.c.compiler.option.debugging.gprof.1800256449" name="Generate gprof information (-pg)" superClass="gnu.c.compiler.option.debugging.gprof" value="true" valueType="boolean"/>
+</tool>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.659046066" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.1435973949" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/duma/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/fbgrab"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/Ifc51/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/libsndfile-1_0_16/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/intel/include"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.665875399" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.1419899613" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.1111724604" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.1160524210" name="Other debugging flags" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.36149099" name="Generate gprof information (-pg)" superClass="gnu.cpp.compiler.option.debugging.gprof" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.294163251" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.most" valueType="enumerated"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.288359914" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++ -pg" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.1281734505" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.1323225622" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="stringList">
+<listOptionValue builtIn="false" value="&quot;\workspace_VA\VisualAudio\third_party\duma\lib&quot;"/>
+</option>
+<option id="gnu.cpp.link.option.libs.1205767865" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs"/>
+<option id="gnu.cpp.link.option.userobjs.669042932" name="Other objects" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.1777342319" name="Other options (-Xlinker [option])" superClass="gnu.cpp.link.option.other"/>
+<option id="gnu.cpp.link.option.flags.944038884" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.1111980908" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+=======
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.734784351" name="DebugWithDuma" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.136960936" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.9978791" name="Gnu Make" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.1413038020" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug"/>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.76426194" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.104289367" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel_CV/cv/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel_CV/cxcore/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/duma/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/fbgrab}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/Ifc51/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/libsndfile-1_0_16/include}&quot;"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/intel/include}&quot;"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.762363641" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.439631185" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.2139839660" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.1242234263" name="Other debugging flags" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.2141137420" name="Generate gprof information (-pg)" superClass="gnu.cpp.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.472011186" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.259584787" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.1216406734" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="stringList">
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/duma/lib}&quot;"/>
+</option>
+<option id="gnu.cpp.link.option.libs.2090757563" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs" valueType="libs">
+<listOptionValue builtIn="false" value="dumafbnoleak"/>
+</option>
+<option id="gnu.cpp.link.option.userobjs.1655029971" name="Other objects" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cxcore.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cv.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cv100.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel_CV\lib\cxcore100.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.2094939358" name="Other options (-Xlinker [option])" superClass="gnu.cpp.link.option.other"/>
+<option id="gnu.cpp.link.option.flags.1881096190" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.1049494430" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+>>>>>>> .r229
+<macros/>
+<<<<<<< .mine
+</toolChain>
+<resourceConfiguration exclude="true" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.813173744./VisualAudio/third_party/fbgrab/fbgrab.cpp" name="fbgrab.cpp" rcbsApplicability="disable" resourcePath="/VisualAudio/third_party/fbgrab/fbgrab.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.439419892">
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.439419892" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.659046066"/>
+</resourceConfiguration>
+</configuration>
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.122906524" name="DebugWithDuma" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.1388320" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.2100472601" name="Gnu Make" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.872108673" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+<option id="gnu.c.compiler.option.debugging.gprof.927222288" name="Generate gprof information (-pg)" superClass="gnu.c.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+</tool>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.877070976" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.1339751478" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/include"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/opencv/include}&quot;"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/duma/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/fbgrab"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/Ifc51/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/libsndfile-1_0_16/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/intel/include"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.935281948" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.338663620" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.1148131484" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.260128355" name="Other debugging flags" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.1218286166" name="Generate gprof information (-pg)" superClass="gnu.cpp.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.1711563557" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level.444210826" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level" value="gnu.cpp.compiler.debugging.level.default" valueType="enumerated"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.1554345556" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.1209777978" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.1089588816" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="stringList">
+<listOptionValue builtIn="false" value="&quot;\workspace_VA\VisualAudio\third_party\duma\lib&quot;"/>
+</option>
+<option id="gnu.cpp.link.option.libs.1866987463" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs" valueType="libs">
+<listOptionValue builtIn="false" value="dumafb"/>
+</option>
+<option id="gnu.cpp.link.option.userobjs.2002202828" name="Other objects" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cv.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cxcore.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.2039684015" name="Other options (-Xlinker [option])" superClass="gnu.cpp.link.option.other" valueType="stringList">
+<listOptionValue builtIn="false" value="-Map"/>
+<listOptionValue builtIn="false" value="mymap.txt"/>
+</option>
+<option id="gnu.cpp.link.option.flags.300230535" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.820158313" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+<macros/>
+</toolChain>
+<resourceConfiguration exclude="true" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.122906524./VisualAudio/third_party/fbgrab/fbgrab.cpp" name="fbgrab.cpp" rcbsApplicability="disable" resourcePath="/VisualAudio/third_party/fbgrab/fbgrab.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.141201707">
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.141201707" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.877070976"/>
+</resourceConfiguration>
+</configuration>
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="gcc options -fstack-protector -fmudflap" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1282963302" name="DebugMemProtect" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.2092932855" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.1491861137" name="Gnu Make" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.370942202" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+<option id="gnu.c.compiler.option.debugging.gprof.1805608171" name="Generate gprof information (-pg)" superClass="gnu.c.compiler.option.debugging.gprof" value="true" valueType="boolean"/>
+</tool>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.6698861" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.110970209" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/include"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/opencv/include}&quot;"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/duma/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/fbgrab"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/Ifc51/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/libsndfile-1_0_16/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/intel/include"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.1443346374" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.1860718312" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0 -Wno-sign-compare  -Wno-long-long" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.619719720" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.527633961" name="Other debugging flags" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.2092260920" name="Generate gprof information (-pg)" superClass="gnu.cpp.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.21571264" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+<option id="gnu.cpp.compiler.option.warnings.pedantic.1990104321" superClass="gnu.cpp.compiler.option.warnings.pedantic" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level.1419730119" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level" value="gnu.cpp.compiler.debugging.level.max" valueType="enumerated"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.1030959811" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.2139114881" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.2039365814" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="stringList">
+<listOptionValue builtIn="false" value="&quot;\workspace_VA\VisualAudio\third_party\duma\lib&quot;"/>
+</option>
+<option id="gnu.cpp.link.option.libs.766402505" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs"/>
+<option id="gnu.cpp.link.option.userobjs.1037052057" name="Other objects" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cv.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cxcore.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.1582085788" name="Other options (-Xlinker [option])" superClass="gnu.cpp.link.option.other" valueType="stringList">
+<listOptionValue builtIn="false" value="-Map"/>
+<listOptionValue builtIn="false" value="mymap.txt"/>
+</option>
+<option id="gnu.cpp.link.option.flags.967663731" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+<option id="gnu.cpp.link.option.strip.1218989973" superClass="gnu.cpp.link.option.strip" value="false" valueType="boolean"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.1722839159" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+<macros/>
+</toolChain>
+<resourceConfiguration exclude="true" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1282963302./VisualAudio/third_party/fbgrab/fbgrab.cpp" name="fbgrab.cpp" rcbsApplicability="disable" resourcePath="/VisualAudio/third_party/fbgrab/fbgrab.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.2115182519">
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.244230953.2115182519" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.6698861"/>
+</resourceConfiguration>
+</configuration>
+<configuration artifactExtension="exe" artifactName="VisualAudio" cleanCommand="rm -rf" description="" errorParsers="org.eclipse.cdt.core.MakeErrorParser;org.eclipse.cdt.core.GCCErrorParser;org.eclipse.cdt.core.GLDErrorParser;org.eclipse.cdt.core.GASErrorParser" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1892876500" name="DebugWithoutDuma" parent="cdt.managedbuild.config.gnu.cygwin.exe.debug">
+<toolChain id="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug.1937113456" name="GCC Tool Chain" superClass="cdt.managedbuild.toolchain.gnu.cygwin.exe.debug">
+<builder arguments="-k" command="mingw32-make" id="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug.1143218397" name="Gnu Make" superClass="cdt.managedbuild.target.gnu.builder.cygwin.exe.debug"/>
+<tool id="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug.198616712" name="GCC C Compiler" superClass="cdt.managedbuild.tool.gnu.c.compiler.cygwin.exe.debug">
+<option id="gnu.c.compiler.option.debugging.gprof.1083752847" name="Generate gprof information (-pg)" superClass="gnu.c.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+<option id="gnu.c.compiler.cygwin.exe.debug.option.optimization.level.1212563832" superClass="gnu.c.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.c.optimization.level.most" valueType="enumerated"/>
+</tool>
+<tool command="g++ " id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.590438415" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug">
+<option id="gnu.cpp.compiler.option.include.paths.604682398" name="Include paths (-I)" superClass="gnu.cpp.compiler.option.include.paths" valueType="includePath">
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/include"/>
+<listOptionValue builtIn="false" value="&quot;${workspace_loc:/VisualAudio/third_party/opencv/include}&quot;"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/fbgrab"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/Ifc51/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/libsndfile-1_0_16/include"/>
+<listOptionValue builtIn="false" value="F:/workspace_VA/VisualAudio/third_party/intel/include"/>
+</option>
+<option id="gnu.cpp.compiler.option.warnings.allwarn.384489702" name="All warnings (-Wall)" superClass="gnu.cpp.compiler.option.warnings.allwarn" value="true" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.other.other.909057761" name="Other flags" superClass="gnu.cpp.compiler.option.other.other" value="-c -fmessage-length=0" valueType="string"/>
+<option id="gnu.cpp.compiler.option.warnings.nowarn.1040763610" name="Inhibit all warnings (-w)" superClass="gnu.cpp.compiler.option.warnings.nowarn" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.option.debugging.other.863092389" name="Other debugging flags" superClass="gnu.cpp.compiler.option.debugging.other" value="" valueType="string"/>
+<option id="gnu.cpp.compiler.option.debugging.gprof.1520458479" name="Generate gprof information (-pg)" superClass="gnu.cpp.compiler.option.debugging.gprof" value="false" valueType="boolean"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level.1240037589" name="Optimization Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.optimization.level" value="gnu.cpp.compiler.optimization.level.none" valueType="enumerated"/>
+<option id="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level.587878556" name="Debug Level" superClass="gnu.cpp.compiler.cygwin.exe.debug.option.debugging.level" value="gnu.cpp.compiler.debugging.level.default" valueType="enumerated"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug.2005767431" name="GCC C Linker" superClass="cdt.managedbuild.tool.gnu.c.linker.cygwin.exe.debug"/>
+<tool command="g++" id="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug.542413249" name="GCC C++ Linker" superClass="cdt.managedbuild.tool.gnu.cpp.linker.cygwin.exe.debug">
+<option id="gnu.cpp.link.option.paths.196587291" name="Library search path (-L)" superClass="gnu.cpp.link.option.paths" valueType="stringList">
+<listOptionValue builtIn="false" value="&quot;\workspace_VA\VisualAudio\third_party\duma\lib&quot;"/>
+</option>
+<option id="gnu.cpp.link.option.libs.1563248661" name="Libraries (-l)" superClass="gnu.cpp.link.option.libs"/>
+<option id="gnu.cpp.link.option.userobjs.609407296" name="Other objects" superClass="gnu.cpp.link.option.userobjs" valueType="userObjs">
+<listOptionValue builtIn="false" value="..\third_party\fbgrab\fbgrab.obj"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifc14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcapi.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\Ifc51\lib\ifcdsp14.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\Lib\MSVC\nsp.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\intel\lib\msvc\nsp.dll"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cv.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\opencv\lib\cxcore.lib"/>
+<listOptionValue builtIn="false" value="..\third_party\libsndfile-1_0_16\lib\libsndfile-1.dll"/>
+</option>
+<option id="gnu.cpp.link.option.other.1650410326" name="Other options (-Xlinker [option])" superClass="gnu.cpp.link.option.other" valueType="stringList">
+<listOptionValue builtIn="false" value="-Map"/>
+<listOptionValue builtIn="false" value="mymap.txt"/>
+</option>
+<option id="gnu.cpp.link.option.flags.244704521" name="Linker flags" superClass="gnu.cpp.link.option.flags" value="" valueType="string"/>
+</tool>
+<tool id="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug.844213854" name="GCC Assembler" superClass="cdt.managedbuild.tool.gnu.assembler.cygwin.exe.debug"/>
+<macros/>
+</toolChain>
+<resourceConfiguration exclude="true" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1892876500./VisualAudio/third_party/fbgrab/fbgrab.cpp" name="fbgrab.cpp" rcbsApplicability="disable" resourcePath="/VisualAudio/third_party/fbgrab/fbgrab.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.877070976.1801339609">
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.877070976.1801339609" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.590438415"/>
+</resourceConfiguration>
+<resourceConfiguration exclude="true" id="cdt.managedbuild.config.gnu.cygwin.exe.debug.1892876500./VisualAudio/misc/misc.cpp" name="misc.cpp" rcbsApplicability="disable" resourcePath="/VisualAudio/misc/misc.cpp" toolsToInvoke="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.590438415./VisualAudio/misc/misc.cpp">
+<tool id="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.590438415./VisualAudio/misc/misc.cpp" name="GCC C++ Compiler" superClass="cdt.managedbuild.tool.gnu.cpp.compiler.cygwin.exe.debug.590438415"/>
+</resourceConfiguration>
+</configuration>
+<macros/>
+=======
+</toolChain>
+</configuration>
+<macros/>
+>>>>>>> .r229
+</project>
+</ManagedProjectBuildInfo>
